@@ -138,7 +138,8 @@ learned by breaking:
 
 | Week | Date | Report | Articles | Emailed |
 |---|---|---|---|---|
-| `2026-W51` | 2026-12-18 | [open](https://booya1986.github.io/ld-digest/reports/2026-W51/) | 10 |  |
+| `2026-W52` | 2026-12-25 | [open](https://booya1986.github.io/ld-digest/reports/2026-W52/) | 10 |  |
+| `2026-W51` | 2026-12-18 | [open](https://booya1986.github.io/ld-digest/reports/2026-W51/) | 10 | ✅ |
 | `2026-W50` | 2026-12-11 | [open](https://booya1986.github.io/ld-digest/reports/2026-W50/) | 10 | ✅ |
 | `2026-W49` | 2026-12-04 | [open](https://booya1986.github.io/ld-digest/reports/2026-W49/) | 10 | ✅ |
 | `2026-W48` | 2026-11-27 | [open](https://booya1986.github.io/ld-digest/reports/2026-W48/) | 10 | ✅ |
@@ -158,5 +159,5 @@ learned by breaking:
 | `2026-W34` | 2026-08-21 | [open](https://booya1986.github.io/ld-digest/reports/2026-W34/) | 10 | ✅ |
 | `2026-W33` | 2026-08-16 | [open](https://booya1986.github.io/ld-digest/reports/2026-W33/) | 10 | ✅ |
 
-_19 reports._
+_20 reports._
 <!-- REPORTS:END -->
